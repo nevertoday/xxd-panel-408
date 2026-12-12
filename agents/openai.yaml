@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 408"
+  short_description: "位元迸片：把照片下半转成黑白位图剪影与放射线路图形"
+  default_prompt: "Use $xxd-panel-408 to turn my photo into One-Bit Burst artwork."

@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 408｜One-Bit Burst: turns a photo into a vertical diptych, keeping the upper half photographic and rendering the lower half as a black-and-white one-bit bitmap poster on pure white. The subject becomes a black silhouette; objects break into hollow geometric shards and dot-matrix circuits radiating from one point. Pixel-stepped edges, thresholded blocks and a white-gapped pixel contour create a cold early-computer look. A symmetrical three-tier layout places a photo-derived title above the burst and a centred silhouette below, balanced by mirrored circuit bands. A square-dot rule sits beneath the title. Text may use any language, with Chinese in simplified characters. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-408 or asks for a one-bit black-and-white burst poster, pixel silhouettes or dot-matrix circuit graphics from a photo.",
+  "short_description": "位元迸片：把照片下半转成黑白位图剪影与放射线路图形",
+  "zh-CN": {
+    "name": "位元迸片",
+    "tagline": "上半保留照片，下半把主体化作黑白位图剪影与放射碎片。",
+    "look": "上半是原照片，下半是纯白底上的黑白图形。主体变成实心黑色剪影，相关物件化作从一点迸出的空心几何碎片和点阵线路模块；边缘呈像素阶梯，实心形状外隔一道白缝再绕出像素轮廓。画面按中轴分成标题、放射图形和居中剪影三层，左右镜像的线路带平衡底部，图形与文字占据下半大部分，四周留窄边。标题取自照片里的具体物件、动作或地点，每行一个词，下面压着方点虚线；文字像旧电脑启动屏上的字。",
+    "traits": [
+      "黑白实心剪影",
+      "放射几何碎片",
+      "点阵线路模块",
+      "像素阶梯边缘",
+      "中轴对称构图"
+    ],
+    "good": [
+      "主体轮廓清楚的单个物件：自行车、咖啡杯",
+      "姿态鲜明的动物或人物：奔跑的狗、侧面人像",
+      "形状醒目的植物或建筑：天竺葵、白色楼梯"
+    ],
+    "poor": [
+      "主体互相遮挡或难以分辨的拥挤场景",
+      "依赖细腻灰阶、丰富颜色或写实细节的照片",
+      "需要保留原有招牌、标签或文字内容的照片"
+    ]
+  },
+  "en": {
+    "name": "One-Bit Burst",
+    "tagline": "Keeps the photo above and turns its subject below into a black-and-white bitmap burst.",
+    "look": "The upper half remains a photograph; the lower half is black-and-white artwork on pure white. The subject becomes a solid black silhouette, while related objects turn into hollow geometric shards and dot-matrix circuit modules radiating from one point. Pixel-stepped edges mark the forms, with a narrow white gap and pixel contour around solid masses. The lower composition stacks a title, radial burst and centred silhouette on a central axis, balanced by mirrored circuit bands at the sides. A one-word-per-line title comes from a concrete object, action or place in the photo, with a square-dot rule beneath it; the lettering recalls an old computer startup screen.",
+    "traits": [
+      "Black silhouette",
+      "Radial geometric shards",
+      "Dot-matrix circuits",
+      "Pixel-stepped edges",
+      "Axial symmetry"
+    ],
+    "good": [
+      "A single clear object, such as a bicycle or coffee cup",
+      "An animal or person with a distinct pose, such as a running dog or profile",
+      "A plant or structure with a recognisable shape, such as a geranium or staircase"
+    ],
+    "poor": [
+      "Crowded scenes with overlapping or indistinct subjects",
+      "Photos that depend on subtle greys, rich colour or realistic detail",
+      "Photos whose existing sign, label or wording must remain readable"
+    ]
+  },
+  "ja": {
+    "name": "一ビットの閃光",
+    "tagline": "上半分に写真を残し、下半分を白黒のビットマップ表現に変えます。",
+    "look": "上半分は写真のまま、下半分は純白の地に白黒の図形で表します。主体は黒く塗りつぶしたシルエットになり、関連する物は一点から放射する中空の幾何学片やドットマトリクスの回路になります。輪郭は階段状のピクセルで、塊の外側には細い白い隙間を置いてピクセルの縁取りを加えます。下半分はタイトル、放射図形、中央のシルエットを軸に沿って重ね、左右対称の回路帯で釣り合いを取ります。写真にある具体的な物、動作、場所から選んだタイトルは一行一語で、その下に四角い点の破線を置き、古いコンピューターの起動画面の文字を思わせます。",
+    "traits": [
+      "黒いシルエット",
+      "放射状の幾何学片",
+      "ドットマトリクス回路",
+      "階段状のピクセル輪郭",
+      "軸対称の構図"
+    ],
+    "good": [
+      "自転車やコーヒーカップのように形が明確な単体",
+      "走る犬や横顔のように姿勢がはっきりした動物や人物",
+      "ゼラニウムや階段のように形が印象的な植物や建物"
+    ],
+    "poor": [
+      "主体が重なり合い、見分けにくい混雑した場面",
+      "繊細な灰色の階調や豊かな色、写実的な細部が必要な写真",
+      "看板やラベルの文字を読める状態で残したい写真"
+    ]
+  },
+  "ko": {
+    "name": "원비트 방사",
+    "tagline": "위쪽에는 사진을 남기고 아래쪽은 흑백 비트맵 방사 그래픽으로 바꿉니다.",
+    "look": "위쪽 절반은 사진으로 남고 아래쪽 절반은 순백 바탕의 흑백 그래픽이 됩니다. 주체는 검은 실루엣으로 단순화되고, 주변 사물은 한 점에서 뻗어 나가는 속 빈 기하학 조각과 도트 매트릭스 회로 모듈로 바뀝니다. 가장자리는 계단형 픽셀로 표현하며, 검은 덩어리 바깥에는 좁은 흰 간격을 두고 픽셀 윤곽을 둘러줍니다. 아래쪽은 제목, 방사형 그래픽, 가운데 실루엣의 세 층으로 중심축을 이루고 양옆의 대칭 회로 띠가 균형을 잡습니다. 제목은 사진 속 구체적인 사물이나 동작, 장소에서 가져와 한 줄에 한 단어씩 놓고 아래에 네모 점선을 긋습니다. 글자는 오래된 컴퓨터의 시작 화면을 떠올리게 합니다.",
+    "traits": [
+      "검은 실루엣",
+      "방사형 기하학 조각",
+      "도트 매트릭스 회로",
+      "계단형 픽셀 가장자리",
+      "중심축 대칭 구성"
+    ],
+    "good": [
+      "자전거나 커피잔처럼 형태가 분명한 단일 사물",
+      "달리는 개나 옆모습처럼 자세가 뚜렷한 동물이나 사람",
+      "제라늄이나 계단처럼 형태가 눈에 띄는 식물이나 구조물"
+    ],
+    "poor": [
+      "주체가 겹쳐 서로 알아보기 어려운 복잡한 장면",
+      "섬세한 회색조나 풍부한 색, 사실적인 세부 묘사가 중요한 사진",
+      "간판이나 라벨의 문구를 읽을 수 있게 보존해야 하는 사진"
+    ]
+  },
+  "ar": {
+    "name": "انفجار أحادي البت",
+    "tagline": "يبقي الصورة في الأعلى ويحوّل العنصر في الأسفل إلى رسم نقطي بالأبيض والأسود.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، بينما يصبح النصف السفلي رسماً أبيض وأسود على أرضية بيضاء خالصة. يتحول العنصر إلى صورة ظلية سوداء مصمتة، وتصبح الأشياء المرتبطة به شظايا هندسية مجوفة ووحدات دوائر نقطية تنطلق من نقطة واحدة. تظهر الحواف على هيئة درجات بكسلية، وتحيط بالكتل المصمتة حدود بكسلية تفصلها عنها فجوة بيضاء رفيعة. ينتظم النصف السفلي في ثلاث طبقات على محور مركزي: عنوان، ثم انفجار شعاعي، ثم صورة ظلية في الوسط، وتوازنها أشرطة دوائر متناظرة على الجانبين. يُؤخذ العنوان من شيء أو فعل أو مكان محدد في الصورة، وتوضع كلمة واحدة في كل سطر وتحته خط من نقاط مربعة؛ وتذكّر الحروف بشاشة بدء حاسوب قديم.",
+    "traits": [
+      "صورة ظلية سوداء",
+      "شظايا هندسية شعاعية",
+      "دوائر نقطية إلكترونية",
+      "حواف بكسلية متدرجة",
+      "تكوين متناظر حول محور"
+    ],
+    "good": [
+      "غرض منفرد واضح الشكل مثل دراجة أو فنجان قهوة",
+      "حيوان أو شخص ذو هيئة مميزة مثل كلب يركض أو وجه جانبي",
+      "نبات أو مبنى بارز الشكل مثل إبرة الراعي أو درج"
+    ],
+    "poor": [
+      "مشاهد مزدحمة تتداخل فيها العناصر أو يصعب تمييزها",
+      "صور تعتمد على تدرجات رمادية دقيقة أو ألوان غنية أو تفاصيل واقعية",
+      "صور يجب أن تبقى فيها عبارات اللافتات أو الملصقات مقروءة"
+    ]
+  }
+}
