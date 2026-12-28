@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 408｜One-Bit Burst: turns a photo into a vertical diptych, keeping the upper half photographic and rendering the lower half as a black-and-white one-bit bitmap poster on pure white. The subject becomes a black silhouette; objects break into hollow geometric shards and dot-matrix circuits radiating from one point. Pixel-stepped edges, thresholded blocks and a white-gapped pixel contour create a cold early-computer look. A symmetrical three-tier layout places a photo-derived title above the burst and a centred silhouette below, balanced by mirrored circuit bands. A square-dot rule sits beneath the title. Text may use any language, with Chinese in simplified characters. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-408 or asks for a one-bit black-and-white burst poster, pixel silhouettes or dot-matrix circuit graphics from a photo.",
-  "short_description": "位元迸片：把照片下半转成黑白位图剪影与放射线路图形",
+  "short_description": "纯黑大剪影·一比特位图·软件包装盒：把照片下半转成黑白位图剪影与放射线路图形",
   "zh-CN": {
-    "name": "位元迸片",
+    "name": "纯黑大剪影·一比特位图·软件包装盒",
+    "old_name": "位元迸片",
+    "open": "彩色的光影和雾气到了这里，全都变成了纯黑纯白。剪影两边排着镜像的电路，头顶上还炸开了一圈空心碎片。",
+    "points": [
+      {
+        "title": "光靠大小拉出一条深街",
+        "text": "雨夜街口那张，最顶上用阿拉伯文写着「雨街」，路灯和空心块从外往里越缩越小。画面里没有明暗过渡，光靠大小的落差，平铺的黑线就拉出了深街的错觉。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "对称里偏偏伸出一截",
+        "text": "红花与小虫那张，黑花被裹在左右呼应的碎片和电路里。两边的架子大体齐整，左下角却斜着伸出一根长花茎。这一截出格把工整的架子顶破了，花束才没显得像贴上去的徽章。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "全图只有黑和白，主角和背景怎么才不粘成一团？沿着主角留一道窄窄的白缝，外头再描一圈像素边，两块黑就谁也不碰谁。画夜里的黑猫最见效，背后再黑，耳朵尖也看得清。",
+    "trick_prompt": "纯白底一比特位图，阈值二值化不留中间灰；主体为实心黑剪影，外隔一道白缝再描像素锯齿边，四周迸射空心碎片，底部配镜像点阵线路。",
+    "when": "轮廓利落、压黑了也不糊的照片：咖啡杯、小狗，或者楼梯。",
     "tagline": "上半保留照片，下半把主体化作黑白位图剪影与放射碎片。",
     "look": "上半是原照片，下半是纯白底上的黑白图形。主体变成实心黑色剪影，相关物件化作从一点迸出的空心几何碎片和点阵线路模块；边缘呈像素阶梯，实心形状外隔一道白缝再绕出像素轮廓。画面按中轴分成标题、放射图形和居中剪影三层，左右镜像的线路带平衡底部，图形与文字占据下半大部分，四周留窄边。标题取自照片里的具体物件、动作或地点，每行一个词，下面压着方点虚线；文字像旧电脑启动屏上的字。",
     "traits": [
