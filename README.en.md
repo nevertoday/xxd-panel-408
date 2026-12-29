@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 408｜One-Bit Burst
+# XXD Panel 408｜Solid Black Silhouette · One-Bit Bitmap · Software Box
 
 **Keeps the photo above and turns its subject below into a black-and-white bitmap burst.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+All the colour, light, shadow, and haze drop down to pure black and white. Mirrored circuits flank the silhouette, and a ring of hollow shards bursts out overhead.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A deep street from size alone"><br><sub>04 · Rainy city street</sub><br><strong>A deep street from size alone</strong><br>In the rainy night intersection shot, the Arabic title at the very top reads شارع المطر, meaning “rain street.” Streetlights and hollow blocks shrink from the outer edges towards the centre. With no shading at all, that drop in size turns flat black lines into the illusion of a deep street.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="One stem breaks the symmetry"><br><sub>05 · Red geraniums</sub><br><strong>One stem breaks the symmetry</strong><br>In the red flower and tiny bug shot, the black flower sits wrapped inside matching shards and circuits on the left and right. The setup on both sides is mostly even, except for one long stem slanting out into the bottom-left corner. That stray stem breaks through the tidy frame, so the bouquet doesn't look like a stuck-on badge.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When a whole image is just black and white, how do you keep the subject from melting into the background? Leave a thin white gap around the subject, then trace a pixel contour just outside it so the two blacks never touch. Try it on a black cat at night: no matter how dark the background gets, the tips of its ears still read clearly.
+
+Copy this line:
+
+> One-bit bitmap on a pure white ground, threshold binarisation leaving no intermediate grey; solid black silhouette subject, separated by a thin white gap and traced with stair-stepped pixel jaggies, hollow outlined shards bursting out all around, mirrored dot-matrix circuit lines along the bottom.
+
+**When to use it:** Photos with clean outlines that won't turn to mush when crushed to black: a coffee cup, a puppy, or a staircase.
+
+**Formerly:** One-Bit Burst<br>**Keywords:** Black silhouette · Radial geometric shards · Dot-matrix circuits · Pixel-stepped edges · Axial symmetry
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 408 prompt.
 
-- **What it looks like:** The upper half remains a photograph; the lower half is black-and-white artwork on pure white. The subject becomes a solid black silhouette, while related objects turn into hollow geometric shards and dot-matrix circuit modules radiating from one point. Pixel-stepped edges mark the forms, with a narrow white gap and pixel contour around solid masses. The lower composition stacks a title, radial burst and centred silhouette on a central axis, balanced by mirrored circuit bands at the sides. A one-word-per-line title comes from a concrete object, action or place in the photo, with a square-dot rule beneath it; the lettering recalls an old computer startup screen.
-- **Keywords:** Black silhouette · Radial geometric shards · Dot-matrix circuits · Pixel-stepped edges · Axial symmetry
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
